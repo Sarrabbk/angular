@@ -8,7 +8,7 @@ import { ConferenceList } from './core/conference-list/conference-list';
 
 @Component({
   selector: 'app-root',
-  imports: [Header,Home,Footer,ConferenceList],
+  imports: [Header, Home, Footer, ConferenceList, RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
